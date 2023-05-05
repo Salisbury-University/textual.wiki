@@ -10,7 +10,7 @@
 
     This project is broken up into three phrases.
 
-# Current Status 
+# COSC426 
 
 ## **End of the Semester** 
 
@@ -81,7 +81,9 @@
     the backend - for a more streamlined experience for the user. This includes a fleshed out search page 
     in addition to more tutorials. There will be additional work on the various analysis tools. 
 
-# **COSC425 Final Presentation/Post Sprint Three**
+# COSC425
+
+## **COSC425 Final Presentation/Post Sprint Three**
 
     We were successful in completing our third sprint goals. We have a working website which 
     contains information pertaining to the data that is present in the database. We have 
