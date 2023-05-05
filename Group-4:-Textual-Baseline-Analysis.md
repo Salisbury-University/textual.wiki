@@ -109,7 +109,7 @@
     
     The tools that we will primarily be using are bootstrap (HTML/CSS), JavaScript, and Python. 
 
-### **Sprint Two**: 17 October 2022 - 7 November 2022
+## **Sprint Two**: 17 October 2022 - 7 November 2022
     
     We were successful in our first sprint goals. We researched, built scrapers, and
     prototyped and built scripts (including neural networks) to analyze and create
