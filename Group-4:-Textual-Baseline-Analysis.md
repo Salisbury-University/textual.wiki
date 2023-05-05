@@ -1,18 +1,18 @@
-## Project Information
+# Project Information
     Course: COSC425/426
     Client: Dr. Randall Cone
     Group Members: Caroline Smith, Ikomi Moki, Joseph Fernandez, Joshua Comfort, William Townsend
 
-## Project Purpose 
+# Project Purpose 
 
     This project seeks to create a database for textual analysis of the English Language through the 
     scraping of a large amount of public domain data. 
 
     This project is broken up into three phrases.
 
-## Current Status 
+# Current Status 
 
-### **End of the Semester** 
+## **End of the Semester** 
 
     As we approach the end of the fourth sprint, it's important to reflect on the progress we've made so 
     far and prepare for the final stage of the project. Over the past few weeks, we've been working hard 
@@ -34,7 +34,7 @@
     little more effort, we can deliver a final product that meets or even exceeds our initial expectations. 
     Let's stay focused, work collaboratively, and finish this project with the highest level of quality possible.
 
-### **Sprint Four**: 10 April 2023 - 30 April 2023
+## **Sprint Four**: 10 April 2023 - 30 April 2023
 
     This sprint will be primarily focused on wrapping up any loose ends for the current state of the project.
     We will contnue to add more data to the database all of the way to the end of the semester, work on 
@@ -44,7 +44,7 @@
     We will also strive to update the database with clear documentation on the chance that the project gets passed
     down to another COSC425 group in the future. 
 
-### **Sprint Three**: 13 March 2023 - 09 April 2023
+## **Sprint Three**: 13 March 2023 - 09 April 2023
 
     As we move into the final two sprints of the semester, we are going to be focusing on data collection 
     in order to beef up the amount of data in the database, finalize tutorials present on the website
@@ -55,7 +55,7 @@
     create a collection of English textual data that can be used by the public for analysis and various other
     activities. 
 
-### **Sprint Two**: 20 February 2023 - 12 March 2023
+## **Sprint Two**: 20 February 2023 - 12 March 2023
 
     This sprint is continuing the work we began in the last sprint with touching up on parts of the project
     that we looked at last sprint. This includes a focus on demos for the website, restructuring scrapers
@@ -68,7 +68,7 @@
     Code itself should be as well for the chance that only group picks up the project once the current
     team graduates in the coming spring. 
 
-### **Sprint One**: 30 January 2023 - 19 February 2023
+## **Sprint One**: 30 January 2023 - 19 February 2023
 
     As we move into COSC426, we are looking more at polishing the code written and parts of the
     project that we worked on last semester. We will also be using GitHub more effectively
@@ -81,21 +81,21 @@
     the backend - for a more streamlined experience for the user. This includes a fleshed out search page 
     in addition to more tutorials. There will be additional work on the various analysis tools. 
 
-### **COSC425 Final Presentation/Post Sprint Three**
+# **COSC425 Final Presentation/Post Sprint Three**
 
-    We were sucessful in completing our third sprint goals. We have a working website which 
+    We were successful in completing our third sprint goals. We have a working website which 
     contains information pertaining to the data that is present in the database. We have 
     over 16 million data samples present in our database at this time, which is a huge
     achievement. 
     
-    As we move into te future, we will be working on making our website more responsive. We 
+    As we move into the future, we will be working on making our website more responsive. We 
     want to add visualizations, which will be a large part of phase three. We additionally 
     want to be able to have the website hosted non-locally. Hopefully this will occur over
     winter break.
     
     The tools we are continuing to use are the same, with bootstrap, JavaScript, and Python.
 
-### **Sprint Three**: 7 November 2022 - 5 December 2022
+## **Sprint Three**: 7 November 2022 - 5 December 2022
 
     We were successful in our second sprint goals. We continued to build our 
     scrapers and refine our analysis scripts. We also got the preliminary database set up
@@ -118,10 +118,10 @@
     out ideas for our database design and implementation. We also need to speed up (or
     implement) parallelization in some areas. 
     
-    We hope to, by the end of this spint, have a prototype database and potentially
+    We hope to, by the end of this sprint, have a prototype database and potentially
     prototype interface with said database. 
 
-### **Sprint One**: 19 September 2022 - 17 October 2022
+## **Sprint One**: 19 September 2022 - 17 October 2022
 
     In the first sprint we will primarily focus on research, which includes
     looking into more sources to scrape, reviewing Python, learning functional
@@ -132,7 +132,7 @@
     also give us a first crack at parallelizing a program of this scale for the
     fastest scraping. 
 
-## Repository Structure 
+# Repository Structure 
 
     (This may not be how it appears currently.)
 
@@ -141,9 +141,9 @@
     /src/website -> maintains the website files
     /src/analysis -> maintains the analysis script files
 
-## The Project Breakdown 
+# The Project Breakdown 
 
-### **Phase One:** Information Acquisition
+## **Phase One:** Information Acquisition
 
     We will be gathering a large number of public domain sources for scraping.
     Think of websites like Wikipedia, Project Gutenberg, or the Internet Archive;
@@ -163,7 +163,7 @@
     Using these, we can classify documents to make their storage in our database a
     simpler endeavor. 
 
-### **Phase Two:** How to Store and Provide Information
+## **Phase Two:** How to Store and Provide Information
 
     Gathering the data is half of the battle. This phase is focused on finding a
     good way to store and present the information. In order for easy functionality 
@@ -177,7 +177,7 @@
     since we want the user experience to be quick and efficient, especially
     accessing the database. 
 
-### **Phase Three:** The Future
+## **Phase Three:** The Future
 
     The primary purpose of this project is to study the way that language changes
     over time. Using the baseline that we create, we want to be able to analyze
