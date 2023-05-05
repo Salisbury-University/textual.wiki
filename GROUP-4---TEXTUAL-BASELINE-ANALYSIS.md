@@ -1,5 +1,4 @@
-# GROUP 4 - TEXTUAL BASELINE ANALYSIS 
-
+## Project Information
     Course: COSC425/426
     Client: Dr. Randall Cone
     Group Members: Caroline Smith, Ikomi Moki, Joseph Fernandez, Joshua Comfort, William Townsend
